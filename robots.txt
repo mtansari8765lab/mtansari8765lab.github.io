@@ -37,3 +37,5 @@ Sitemap: https://mtansari8765lab.github.io/sitemap.xml
 Sitemap: https://mtansari8765lab.github.io/trade-calc/sitemap.xml
 Sitemap: https://mtansari8765lab.github.io/steadycents/sitemap.xml
 Sitemap: https://mtansari8765lab.github.io/findaro/sitemap.xml
+Sitemap: https://mtansari8765lab.github.io/snow-day-calculator/sitemap.xml
+Sitemap: https://mtansari8765lab.github.io/wordle-help/sitemap.xml
