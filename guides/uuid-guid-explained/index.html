@@ -108,22 +108,22 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="../../index.html" aria-label="MaxTools home">
+      <a class="brand" href="../../" aria-label="MaxTools home">
         <img class="brand-logo" src="../../assets/logo.svg" alt="MaxTools" width="160" height="40">
         <span class="brand-tag">Free online tools that run in your browser.</span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">☰</button>
       <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <ul>
-          <li><a href="../../tools/index.html">Tools</a></li>
-          <li><a href="../../index.html#browse-categories">Categories</a></li>
-          <li><a href="../../index.html#guides">Guides</a></li>
+          <li><a href="../../tools/">Tools</a></li>
+          <li><a href="../../#browse-categories">Categories</a></li>
+          <li><a href="../../#guides">Guides</a></li>
           <li><a href="../../about.html">About</a></li>
           <li><a href="../../contact.html">Contact</a></li>
         </ul>
       </nav>
       <div class="header-actions">
-        <form class="site-search" action="../../tools/index.html" method="get" role="search" aria-label="Site search">
+        <form class="site-search" action="../../tools/" method="get" role="search" aria-label="Site search">
           <label class="visually-hidden" for="site-search-input">Search tools</label>
           <input type="search" id="site-search-input" name="q" placeholder="Search tools" autocomplete="off">
           <button type="submit">Search</button>
@@ -135,7 +135,7 @@
 
   <main class="container" id="main-content" tabindex="-1">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="../../index.html">Home</a> › <span aria-current="page">Guides</span> › <span aria-current="page">UUIDs and GUIDs Explained</span>
+      <a href="../../">Home</a> › <span aria-current="page">Guides</span> › <span aria-current="page">UUIDs and GUIDs Explained</span>
     </nav>
 
     <article class="prose">
@@ -146,7 +146,7 @@
       <p>A <strong>UUID</strong> (Universally Unique Identifier) is a 128-bit identifier, standardized in RFC 4122 and updated by RFC 9562. The "universally unique" part is the whole point: the identifier is designed so that anyone, anywhere, can generate one without checking with anyone else, and the chance of two people generating the same one is so small it's not worth worrying about.</p>
       <p>The standard text format is 32 hexadecimal digits in five groups separated by hyphens — the famous <strong>8-4-4-4-12</strong> pattern:</p>
       <p><code>xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx</code> (36 characters including hyphens)</p>
-      <p>Hex digits are case-insensitive, but <strong>lowercase is the convention</strong> — you'll see <code>6f1e9b2a-…</code> far more often than <code>6F1E9B2A-…</code>. If you're normalizing a list of mixed-case UUIDs (from logs, exports, or API responses), our <a href="../../tools/case-converter/index.html">case converter</a> will lowercase them all in one pass.</p>
+      <p>Hex digits are case-insensitive, but <strong>lowercase is the convention</strong> — you'll see <code>6f1e9b2a-…</code> far more often than <code>6F1E9B2A-…</code>. If you're normalizing a list of mixed-case UUIDs (from logs, exports, or API responses), our <a href="../../tools/case-converter/">case converter</a> will lowercase them all in one pass.</p>
 
       <h2>UUID vs GUID: what's the difference?</h2>
       <p><strong>GUID</strong> (Globally Unique Identifier) is Microsoft's term for the same concept. In practice, a GUID is a UUID — specifically, Microsoft's implementation historically followed the version-4 (random) layout with a particular byte ordering. If someone asks for a "GUID generator" and someone else asks for a "UUID generator," they need the same thing: a 128-bit random identifier in the 8-4-4-4-12 format. The two terms are interchangeable in everyday developer conversation.</p>
@@ -163,7 +163,7 @@
 
       <h2>How unique is "universally unique," really?</h2>
       <p>A version-4 UUID has 122 random bits, which means 2<sup>122</sup> — about 5.3 × 10<sup>36</sup> — possible values. The collision math is the birthday problem: you'd need to generate roughly <strong>2.7 quintillion</strong> (2.7 × 10<sup>18</sup>) UUIDs before reaching even a 50% chance of a single duplicate. At a billion UUIDs per second, that takes about 85 years.</p>
-      <p>One honest caveat: this assumes a <em>good</em> random source. UUIDs generated from a weak pseudorandom generator (or a broken one) can collide far more often. In the browser, <code>crypto.randomUUID()</code> uses the operating system's cryptographic randomness — the same kind our <a href="../../tools/password-generator/index.html">password generator</a> relies on — so it's sound. A UUID built from <code>Math.random()</code> is not a real v4 UUID and shouldn't be treated as one.</p>
+      <p>One honest caveat: this assumes a <em>good</em> random source. UUIDs generated from a weak pseudorandom generator (or a broken one) can collide far more often. In the browser, <code>crypto.randomUUID()</code> uses the operating system's cryptographic randomness — the same kind our <a href="../../tools/password-generator/">password generator</a> relies on — so it's sound. A UUID built from <code>Math.random()</code> is not a real v4 UUID and shouldn't be treated as one.</p>
 
       <h2>When to use UUIDs</h2>
       <ul>
@@ -186,8 +186,8 @@
       <ul>
         <li><strong>Hyphens are optional in storage.</strong> The 32-hex-digit form without hyphens is the same UUID. Strip them for compact storage, add them back for display.</li>
         <li><strong>Validate with a pattern, not by length.</strong> A proper check is the regex <code>^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$</code> (case-insensitive) — this catches truncated or malformed IDs that a length check would miss.</li>
-        <li><strong>Normalize case before comparing.</strong> <code>6F1E…</code> and <code>6f1e…</code> are the same UUID, but a string comparison says otherwise. Lowercase everything on input — again, the <a href="../../tools/case-converter/index.html">case converter</a> handles batches.</li>
-        <li><strong>Cleaning pasted lists:</strong> UUIDs copied from logs often come with extra whitespace, blank lines, or duplicates. Run the list through our <a href="../../tools/text-cleaner/index.html">text cleaner</a> to trim lines and remove empties before processing.</li>
+        <li><strong>Normalize case before comparing.</strong> <code>6F1E…</code> and <code>6f1e…</code> are the same UUID, but a string comparison says otherwise. Lowercase everything on input — again, the <a href="../../tools/case-converter/">case converter</a> handles batches.</li>
+        <li><strong>Cleaning pasted lists:</strong> UUIDs copied from logs often come with extra whitespace, blank lines, or duplicates. Run the list through our <a href="../../tools/text-cleaner/">text cleaner</a> to trim lines and remove empties before processing.</li>
       </ul>
 
       <h2>Frequently asked questions</h2>
@@ -217,7 +217,7 @@
       </details>
 
       <h2>Tidy up your identifiers</h2>
-      <p>Working with batches of UUIDs? <a href="../../tools/case-converter/index.html">Normalize their case</a>, <a href="../../tools/text-cleaner/index.html">clean up pasted lists</a> — free, instant, and everything stays in your browser.</p>
+      <p>Working with batches of UUIDs? <a href="../../tools/case-converter/">Normalize their case</a>, <a href="../../tools/text-cleaner/">clean up pasted lists</a> — free, instant, and everything stays in your browser.</p>
     </article>
   </main>
 
@@ -225,10 +225,10 @@
     <div class="footer-inner">
       <nav aria-label="Footer navigation">
         <ul>
-          <li><a href="../../index.html">Home</a></li>
-          <li><a href="../../tools/index.html">All Tools</a></li>
-          <li><a href="../../index.html#browse-categories">Categories</a></li>
-          <li><a href="../../index.html#guides">Guides</a></li>
+          <li><a href="../../">Home</a></li>
+          <li><a href="../../tools/">All Tools</a></li>
+          <li><a href="../../#browse-categories">Categories</a></li>
+          <li><a href="../../#guides">Guides</a></li>
           <li><a href="../../about.html">About</a></li>
           <li><a href="../../contact.html">Contact</a></li>
           <li><a href="../../privacy.html">Privacy</a></li>

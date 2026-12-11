@@ -108,22 +108,22 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="../../index.html" aria-label="MaxTools home">
+      <a class="brand" href="../../" aria-label="MaxTools home">
         <img class="brand-logo" src="../../assets/logo.svg" alt="MaxTools" width="160" height="40">
         <span class="brand-tag">Free online tools that run in your browser.</span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">☰</button>
       <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <ul>
-          <li><a href="../../tools/index.html">Tools</a></li>
-          <li><a href="../../index.html#browse-categories">Categories</a></li>
-          <li><a href="../../index.html#guides">Guides</a></li>
+          <li><a href="../../tools/">Tools</a></li>
+          <li><a href="../../#browse-categories">Categories</a></li>
+          <li><a href="../../#guides">Guides</a></li>
           <li><a href="../../about.html">About</a></li>
           <li><a href="../../contact.html">Contact</a></li>
         </ul>
       </nav>
       <div class="header-actions">
-        <form class="site-search" action="../../tools/index.html" method="get" role="search" aria-label="Site search">
+        <form class="site-search" action="../../tools/" method="get" role="search" aria-label="Site search">
           <label class="visually-hidden" for="site-search-input">Search tools</label>
           <input type="search" id="site-search-input" name="q" placeholder="Search tools" autocomplete="off">
           <button type="submit">Search</button>
@@ -135,7 +135,7 @@
 
   <main class="container" id="main-content" tabindex="-1">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="../../index.html">Home</a> › <span aria-current="page">Guides</span> › <span aria-current="page">Random Numbers Explained</span>
+      <a href="../../">Home</a> › <span aria-current="page">Guides</span> › <span aria-current="page">Random Numbers Explained</span>
     </nav>
 
     <article class="prose">
@@ -144,7 +144,7 @@
 
       <h2>What "random" actually means</h2>
       <p>A sequence is random when each value is <strong>unpredictable</strong>: knowing all previous values gives you no useful information about the next one. That's the whole definition, and it's stricter than it sounds. A sequence like 7, 7, 7, 7, 7 could be perfectly random (a fair process can repeat); a sequence like 1, 2, 3, 4, 5 is not random even though it "looks varied." Randomness is a property of the <em>process</em>, not the output.</p>
-      <p>This is why human "random" choices fail. Ask people to pick a "random" number from 1–10 and most say 7; ask for a random password and they produce pronounceable syllables with a digit at the end. Humans are pattern machines — we're the worst random number generators in the room. Any time unpredictability matters, delegate to a proper source, not your intuition. (Our <a href="../../tools/password-generator/index.html">password generator</a> exists precisely because of this.)</p>
+      <p>This is why human "random" choices fail. Ask people to pick a "random" number from 1–10 and most say 7; ask for a random password and they produce pronounceable syllables with a digit at the end. Humans are pattern machines — we're the worst random number generators in the room. Any time unpredictability matters, delegate to a proper source, not your intuition. (Our <a href="../../tools/password-generator/">password generator</a> exists precisely because of this.)</p>
 
       <h2>True randomness: borrowing unpredictability from physics</h2>
       <p><strong>True random number generators (TRNGs)</strong> harvest unpredictability from physical processes: atmospheric noise, thermal noise in circuits, precise timing of your keystrokes and mouse movements, even quantum phenomena. Because these processes aren't deterministic, their output can't be predicted even in principle.</p>
@@ -165,10 +165,10 @@
 
       <h2>Where good randomness actually matters</h2>
       <ul>
-        <li><strong>Passwords and passphrases.</strong> The highest-stakes everyday use. Each character or word must be unpredictable — see our guide on <a href="../../guides/how-to-create-a-strong-password/index.html">creating strong passwords</a> for the entropy math, and use a generator backed by cryptographic randomness.</li>
+        <li><strong>Passwords and passphrases.</strong> The highest-stakes everyday use. Each character or word must be unpredictable — see our guide on <a href="../../guides/how-to-create-a-strong-password/">creating strong passwords</a> for the entropy math, and use a generator backed by cryptographic randomness.</li>
         <li><strong>Security tokens.</strong> Session IDs, password-reset links, API keys, and anything where "guessable" means "compromised." All need a CSPRNG.</li>
         <li><strong>Fair draws and sampling.</strong> Lotteries, random audits, A/B test assignment, jury selection — anywhere bias (or the <em>appearance</em> of bias) destroys trust.</li>
-        <li><strong>Diceware passphrases.</strong> Rolling physical dice to pick words from a 7,776-word list gives each word about 12.9 bits of entropy. Five words ≈ 64 bits. You can check the word count of any passphrase with our <a href="../../tools/word-counter/index.html">word counter</a> — but generate the words with dice or a CSPRNG, never by inventing them.</li>
+        <li><strong>Diceware passphrases.</strong> Rolling physical dice to pick words from a 7,776-word list gives each word about 12.9 bits of entropy. Five words ≈ 64 bits. You can check the word count of any passphrase with our <a href="../../tools/word-counter/">word counter</a> — but generate the words with dice or a CSPRNG, never by inventing them.</li>
       </ul>
 
       <h2>Where it doesn't matter (much)</h2>
@@ -204,11 +204,11 @@
       </details>
       <details>
         <summary>How many random words make a secure passphrase?</summary>
-        <p>Five words drawn randomly from a 7,776-word diceware list gives about 64 bits of entropy — roughly 90,000 years against a fast offline attack. The words must be <em>randomly</em> selected (dice or a secure generator), not chosen by you. Our <a href="../../guides/how-to-create-a-strong-password/index.html">password guide</a> works through the full math.</p>
+        <p>Five words drawn randomly from a 7,776-word diceware list gives about 64 bits of entropy — roughly 90,000 years against a fast offline attack. The words must be <em>randomly</em> selected (dice or a secure generator), not chosen by you. Our <a href="../../guides/how-to-create-a-strong-password/">password guide</a> works through the full math.</p>
       </details>
 
       <h2>Generate randomness you can trust</h2>
-      <p>Need unpredictable output right now? Our <a href="../../tools/password-generator/index.html">password generator</a> draws from your browser's cryptographic randomness — the same WebCrypto source described above — and nothing ever leaves your device.</p>
+      <p>Need unpredictable output right now? Our <a href="../../tools/password-generator/">password generator</a> draws from your browser's cryptographic randomness — the same WebCrypto source described above — and nothing ever leaves your device.</p>
     </article>
   </main>
 
@@ -216,10 +216,10 @@
     <div class="footer-inner">
       <nav aria-label="Footer navigation">
         <ul>
-          <li><a href="../../index.html">Home</a></li>
-          <li><a href="../../tools/index.html">All Tools</a></li>
-          <li><a href="../../index.html#browse-categories">Categories</a></li>
-          <li><a href="../../index.html#guides">Guides</a></li>
+          <li><a href="../../">Home</a></li>
+          <li><a href="../../tools/">All Tools</a></li>
+          <li><a href="../../#browse-categories">Categories</a></li>
+          <li><a href="../../#guides">Guides</a></li>
           <li><a href="../../about.html">About</a></li>
           <li><a href="../../contact.html">Contact</a></li>
           <li><a href="../../privacy.html">Privacy</a></li>

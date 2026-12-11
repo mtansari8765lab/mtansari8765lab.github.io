@@ -108,22 +108,22 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="../../index.html" aria-label="MaxTools home">
+      <a class="brand" href="../../" aria-label="MaxTools home">
         <img class="brand-logo" src="../../assets/logo.svg" alt="MaxTools" width="160" height="40">
         <span class="brand-tag">Free online tools that run in your browser.</span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">☰</button>
       <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <ul>
-          <li><a href="../../tools/index.html">Tools</a></li>
-          <li><a href="../../index.html#browse-categories">Categories</a></li>
-          <li><a href="../../index.html#guides">Guides</a></li>
+          <li><a href="../../tools/">Tools</a></li>
+          <li><a href="../../#browse-categories">Categories</a></li>
+          <li><a href="../../#guides">Guides</a></li>
           <li><a href="../../about.html">About</a></li>
           <li><a href="../../contact.html">Contact</a></li>
         </ul>
       </nav>
       <div class="header-actions">
-        <form class="site-search" action="../../tools/index.html" method="get" role="search" aria-label="Site search">
+        <form class="site-search" action="../../tools/" method="get" role="search" aria-label="Site search">
           <label class="visually-hidden" for="site-search-input">Search tools</label>
           <input type="search" id="site-search-input" name="q" placeholder="Search tools" autocomplete="off">
           <button type="submit">Search</button>
@@ -135,13 +135,13 @@
 
   <main class="container" id="main-content" tabindex="-1">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="../../index.html">Home</a> › <span aria-current="page">Guides</span> › <span aria-current="page">How to Compare Two Texts</span>
+      <a href="../../">Home</a> › <span aria-current="page">Guides</span> › <span aria-current="page">How to Compare Two Texts</span>
     </nav>
 
     <article class="prose">
       <h1>How to Compare Two Texts and Spot Every Difference</h1>
       <p><strong>Runs 100% in your browser — nothing on this page is uploaded or stored.</strong> Two drafts of one document, two versions of a contract — telling them apart by eye is slow and unreliable. This guide explains how text comparison ("diffing") works, the three comparison levels, how to read the results, and its honest limits.</p>
-      <p>Ready to compare? The free <a href="../../tools/text-diff/index.html">text diff tool</a> runs a word-level comparison in your browser — paste both versions and see every difference highlighted.</p>
+      <p>Ready to compare? The free <a href="../../tools/text-diff/">text diff tool</a> runs a word-level comparison in your browser — paste both versions and see every difference highlighted.</p>
 
       <h2>What "comparing two texts" means</h2>
       <p>A <strong>text diff checker</strong> takes two texts and produces a <strong>diff</strong>: a structured list of what was added, removed, or changed between them. The classic output marks removed lines (often in red, prefixed with <code>−</code>) and added lines (green, <code>+</code>), with unchanged context around them so you can see where each change sits.</p>
@@ -179,7 +179,7 @@
         <li><strong>Unchanged context lines</strong> around changes show you <em>where</em> each change happened — don't ignore them when changes look surprising.</li>
         <li><strong>Side-by-side vs unified:</strong> side-by-side puts old and new next to each other (easier for prose); unified interleaves them with <code>−</code>/<code>+</code> markers (standard for code and patches).</li>
       </ul>
-      <p>When a diff flags huge blocks for a tiny edit, the culprit is usually <strong>formatting noise</strong>: different line endings, trailing whitespace, or re-wrapped paragraphs. Normalize both texts with our <a href="../../tools/text-cleaner/index.html">text cleaner</a> first — the "mysterious" diff usually disappears and the real changes stand out.</p>
+      <p>When a diff flags huge blocks for a tiny edit, the culprit is usually <strong>formatting noise</strong>: different line endings, trailing whitespace, or re-wrapped paragraphs. Normalize both texts with our <a href="../../tools/text-cleaner/">text cleaner</a> first — the "mysterious" diff usually disappears and the real changes stand out.</p>
 
       <h2>Honest limits of automated comparison</h2>
       <p>A diff tool is a diligent idiot: it finds every textual difference and understands none of them. Know the boundaries:</p>
@@ -188,16 +188,16 @@
         <li><strong>Moved text looks like delete + insert.</strong> As explained above, reordering shows as removal plus addition. For heavily restructured documents, the diff can be harder to read than the documents.</li>
         <li><strong>Formatting differences drown out content differences.</strong> Diffing a Word export against a plain-text version flags every line. Compare like with like, or strip formatting first.</li>
         <li><strong>It won't catch what isn't there.</strong> A diff shows changes between two texts; it can't tell you that both are missing a clause that should exist. Absence is invisible.</li>
-        <li><strong>Case and whitespace sensitivity.</strong> "Hello" vs "hello" is a difference to most diff tools. Decide upfront whether case matters — and if it doesn't, normalize with our <a href="../../tools/case-converter/index.html">case converter</a> before comparing.</li>
+        <li><strong>Case and whitespace sensitivity.</strong> "Hello" vs "hello" is a difference to most diff tools. Decide upfront whether case matters — and if it doesn't, normalize with our <a href="../../tools/case-converter/">case converter</a> before comparing.</li>
       </ul>
 
       <h2>A practical workflow</h2>
       <ol>
-        <li><strong>Normalize both texts.</strong> Same line endings, no trailing whitespace, consistent blank lines — the <a href="../../tools/text-cleaner/index.html">text cleaner</a> does this in one pass.</li>
-        <li><strong>Decide if case matters.</strong> If not, lowercase both with the <a href="../../tools/case-converter/index.html">case converter</a>.</li>
+        <li><strong>Normalize both texts.</strong> Same line endings, no trailing whitespace, consistent blank lines — the <a href="../../tools/text-cleaner/">text cleaner</a> does this in one pass.</li>
+        <li><strong>Decide if case matters.</strong> If not, lowercase both with the <a href="../../tools/case-converter/">case converter</a>.</li>
         <li><strong>Pick your granularity.</strong> Line-level for code and configs; word-level for prose; character-level for hunting typos.</li>
         <li><strong>Read the diff, then read around it.</strong> Check the unchanged context lines — a change that looks fine in isolation can be wrong in context.</li>
-        <li><strong>For long documents, check the counts.</strong> Before diving in, run both versions through the <a href="../../tools/word-counter/index.html">word counter</a>: if one draft is 400 words shorter, you know something structural happened before you read a single diff line.</li>
+        <li><strong>For long documents, check the counts.</strong> Before diving in, run both versions through the <a href="../../tools/word-counter/">word counter</a>: if one draft is 400 words shorter, you know something structural happened before you read a single diff line.</li>
       </ol>
 
       <h2>Frequently asked questions</h2>
@@ -227,7 +227,7 @@
       </details>
 
       <h2>Prepare your texts for comparison</h2>
-      <p>Clean diffs start with clean input: <a href="../../tools/text-cleaner/index.html">normalize your text</a>, <a href="../../tools/case-converter/index.html">unify the case</a>, and <a href="../../tools/word-counter/index.html">check the word counts</a> — free, instant, and private in your browser. Then compare the two versions with the <a href="../../tools/text-diff/index.html">text diff tool</a>.</p>
+      <p>Clean diffs start with clean input: <a href="../../tools/text-cleaner/">normalize your text</a>, <a href="../../tools/case-converter/">unify the case</a>, and <a href="../../tools/word-counter/">check the word counts</a> — free, instant, and private in your browser. Then compare the two versions with the <a href="../../tools/text-diff/">text diff tool</a>.</p>
     </article>
   </main>
 
@@ -235,10 +235,10 @@
     <div class="footer-inner">
       <nav aria-label="Footer navigation">
         <ul>
-          <li><a href="../../index.html">Home</a></li>
-          <li><a href="../../tools/index.html">All Tools</a></li>
-          <li><a href="../../index.html#browse-categories">Categories</a></li>
-          <li><a href="../../index.html#guides">Guides</a></li>
+          <li><a href="../../">Home</a></li>
+          <li><a href="../../tools/">All Tools</a></li>
+          <li><a href="../../#browse-categories">Categories</a></li>
+          <li><a href="../../#guides">Guides</a></li>
           <li><a href="../../about.html">About</a></li>
           <li><a href="../../contact.html">Contact</a></li>
           <li><a href="../../privacy.html">Privacy</a></li>

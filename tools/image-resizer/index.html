@@ -127,22 +127,22 @@
   <a class="skip-link" href="#main-content">Skip to main content</a>
   <header class="site-header">
     <div class="header-inner">
-      <a class="brand" href="../../index.html" aria-label="MaxTools home">
+      <a class="brand" href="../../" aria-label="MaxTools home">
         <img class="brand-logo" src="../../assets/logo.svg" alt="MaxTools" width="160" height="40">
         <span class="brand-tag">Free online tools that run in your browser.</span>
       </a>
       <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">&#9776;</button>
       <nav class="main-nav" id="main-nav" aria-label="Main navigation">
         <ul>
-          <li><a href="../../tools/index.html">Tools</a></li>
-          <li><a href="../../index.html#browse-categories">Categories</a></li>
-          <li><a href="../../index.html#guides">Guides</a></li>
+          <li><a href="../../tools/">Tools</a></li>
+          <li><a href="../../#browse-categories">Categories</a></li>
+          <li><a href="../../#guides">Guides</a></li>
           <li><a href="../../about.html">About</a></li>
           <li><a href="../../contact.html">Contact</a></li>
         </ul>
       </nav>
       <div class="header-actions">
-        <form class="site-search" action="../../tools/index.html" method="get" role="search" aria-label="Site search">
+        <form class="site-search" action="../../tools/" method="get" role="search" aria-label="Site search">
           <label class="visually-hidden" for="site-search-input">Search tools</label>
           <input type="search" id="site-search-input" name="q" placeholder="Search tools" autocomplete="off">
           <button type="submit">Search</button>
@@ -154,7 +154,7 @@
 
   <main class="container" id="main-content" tabindex="-1">
     <nav class="breadcrumbs" aria-label="Breadcrumb">
-      <a href="../../index.html">Home</a> &#8250; <a href="../index.html">Tools</a> &#8250; <span aria-current="page">Image Resizer</span>
+      <a href="../../">Home</a> &#8250; <a href="../">Tools</a> &#8250; <span aria-current="page">Image Resizer</span>
     </nav>
 
     <h1>Free Image Resizer</h1>
@@ -225,7 +225,7 @@
         <li>The tool resizes proportionally only — it cannot crop, rotate or stretch an image into a different shape. For a square avatar from a landscape photo, crop elsewhere first.</li>
         <li>Dimensions round to whole pixels, so results on odd sizes can differ from the exact ratio by a single pixel.</li>
         <li>Very large images (50+ megapixels) may hit browser memory limits on low-end devices.</li>
-        <li>JPG output uses high quality (0.92); for aggressive file-size shrinking use the <a href="../image-compressor/index.html">Image Compressor</a> instead.</li>
+        <li>JPG output uses high quality (0.92); for aggressive file-size shrinking use the <a href="../image-compressor/">Image Compressor</a> instead.</li>
       </ul>
     </section>
 
@@ -253,7 +253,7 @@
       </details>
       <details>
         <summary>What's the difference between resizing and compressing?</summary>
-        <p>Resizing changes the pixel dimensions (4000×3000 becomes 800×600); compressing reduces the file size at the same dimensions by lowering quality. They solve different problems: resize when the image is physically too big for its display slot, compress when the file is too heavy to send. For web publishing, do both — resize to the display size first, then run the result through the <a href="../image-compressor/index.html">Image Compressor</a>.</p>
+        <p>Resizing changes the pixel dimensions (4000×3000 becomes 800×600); compressing reduces the file size at the same dimensions by lowering quality. They solve different problems: resize when the image is physically too big for its display slot, compress when the file is too heavy to send. For web publishing, do both — resize to the display size first, then run the result through the <a href="../image-compressor/">Image Compressor</a>.</p>
       </details>
       <details>
         <summary>Can I enlarge a small image for printing?</summary>
@@ -261,16 +261,16 @@
       </details>
       <details>
         <summary>Why did my file get bigger after shrinking it?</summary>
-        <p>Usually a format mismatch: shrinking a photographic PNG and saving it as PNG again keeps the inefficient lossless encoding, so a 1.8 MB screenshot can still be large at smaller dimensions. If the file needs to be small, also switch the output format — JPG or WebP for photos — and consider the <a href="../image-compressor/index.html">Image Compressor</a>, which is purpose-built for file size. Resize controls dimensions; format and quality control file size.</p>
+        <p>Usually a format mismatch: shrinking a photographic PNG and saving it as PNG again keeps the inefficient lossless encoding, so a 1.8 MB screenshot can still be large at smaller dimensions. If the file needs to be small, also switch the output format — JPG or WebP for photos — and consider the <a href="../image-compressor/">Image Compressor</a>, which is purpose-built for file size. Resize controls dimensions; format and quality control file size.</p>
       </details>
     </section>
 
     <section class="related-tools" aria-labelledby="related">
       <h2 id="related">Related tools</h2>
       <div class="tool-grid">
-        <a class="tool-card" href="../image-compressor/index.html" data-category="images-pdf"><h3>Image Compressor</h3><p>Shrink file size by quality or to an exact target like 100KB.</p><span class="card-cta">Open tool &rarr;</span></a>
-        <a class="tool-card" href="../image-converter/index.html" data-category="images-pdf"><h3>JPG to PNG Converter</h3><p>Convert between JPG, PNG and WebP formats.</p><span class="card-cta">Open tool &rarr;</span></a>
-        <a class="tool-card" href="../favicon-generator/index.html" data-category="images-pdf"><h3>Favicon Generator</h3><p>Turn any image into a multi-size favicon.ico.</p><span class="card-cta">Open tool &rarr;</span></a>
+        <a class="tool-card" href="../image-compressor/" data-category="images-pdf"><h3>Image Compressor</h3><p>Shrink file size by quality or to an exact target like 100KB.</p><span class="card-cta">Open tool &rarr;</span></a>
+        <a class="tool-card" href="../image-converter/" data-category="images-pdf"><h3>JPG to PNG Converter</h3><p>Convert between JPG, PNG and WebP formats.</p><span class="card-cta">Open tool &rarr;</span></a>
+        <a class="tool-card" href="../favicon-generator/" data-category="images-pdf"><h3>Favicon Generator</h3><p>Turn any image into a multi-size favicon.ico.</p><span class="card-cta">Open tool &rarr;</span></a>
       </div>
     </section>
   </main>
@@ -279,10 +279,10 @@
     <div class="footer-inner">
       <nav aria-label="Footer navigation">
         <ul>
-          <li><a href="../../index.html">Home</a></li>
-          <li><a href="../index.html">All Tools</a></li>
-          <li><a href="../../index.html#browse-categories">Categories</a></li>
-          <li><a href="../../index.html#guides">Guides</a></li>
+          <li><a href="../../">Home</a></li>
+          <li><a href="../">All Tools</a></li>
+          <li><a href="../../#browse-categories">Categories</a></li>
+          <li><a href="../../#guides">Guides</a></li>
           <li><a href="../../about.html">About</a></li>
           <li><a href="../../contact.html">Contact</a></li>
           <li><a href="../../privacy.html">Privacy</a></li>
