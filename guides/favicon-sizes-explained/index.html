@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;family=Space+Grotesk:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <script>(function(){try{var t=localStorage.getItem('maxtools-theme');document.documentElement.setAttribute('data-theme',t==='light'?'light':'dark');}catch(e){document.documentElement.setAttribute('data-theme','dark');}})();</script>
+  <title>Favicon Sizes Explained: 16, 32, 180, 192, 512 | MaxTools</title>
+  <meta name="description" content="Which favicon sizes you actually need, what each is for, and what MDN, Apple, Google and the W3C actually say — plus ICO vs PNG vs SVG and manifest code.">
+  <link rel="canonical" href="https://mtansari8765lab.github.io/guides/favicon-sizes-explained/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="MaxTools">
+  <meta property="og:title" content="Favicon Sizes Explained: 16, 32, 180, 192, 512 | MaxTools">
+  <meta property="og:description" content="Which favicon sizes you actually need, what each is for, and what MDN, Apple, Google and the W3C actually say — plus ICO vs PNG vs SVG and manifest code.">
+  <meta property="og:url" content="https://mtansari8765lab.github.io/guides/favicon-sizes-explained/">
+  <meta property="og:image" content="https://mtansari8765lab.github.io/assets/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Favicon Sizes Explained: 16, 32, 180, 192, 512 | MaxTools">
+  <meta name="twitter:description" content="Which favicon sizes you actually need, what each is for, and what MDN, Apple, Google and the W3C actually say — plus ICO vs PNG vs SVG and manifest code.">
+  <meta name="twitter:image" content="https://mtansari8765lab.github.io/assets/og-image.png">
+  <link rel="stylesheet" href="../../assets/style.css">
+  <link rel="icon" type="image/svg+xml" href="../../assets/favicon.svg">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T2LH1SV8Y5"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('consent', 'default', {'analytics_storage': 'denied'});
+  gtag('js', new Date());
+  gtag('config', 'G-T2LH1SV8Y5');
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8008490095120298"
+     crossorigin="anonymous"></script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Favicon Sizes Explained: 16, 32, 180, 192 and 512",
+  "description": "Which favicon sizes you actually need, what each is for, and what MDN, Apple, Google and the W3C actually say — plus ICO vs PNG vs SVG and manifest code.",
+  "author": {
+    "@type": "Organization",
+    "name": "MaxTools"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "MaxTools"
+  },
+  "mainEntityOfPage": "https://mtansari8765lab.github.io/guides/favicon-sizes-explained/",
+  "datePublished": "2026-12-21",
+  "dateModified": "2026-12-21"
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is the most important favicon size?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No single size covers everything. A multi-size favicon.ico (16/32/48) plus 180×180 covers tabs, Search and iPhone home screens; add 192/512 if the site is installable."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Must a favicon be a multiple of 48×48 for Google?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. Current guidance: square, at least 8×8px, larger than 48×48px recommended."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can one 512×512 PNG do everything?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Platforms will scale it, and MDN notes one large image is usually sufficient. Trade-offs: detail loss at 16×16 and extra download weight."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Where do the files go?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Site root is the safe default — browsers request /favicon.ico there and Apple searches the root for apple-touch-icon.png. Explicit links allow hosting elsewhere."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Why isn't my new favicon showing?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Verify the file loads, tags are in the <head> (home page for Google), and robots.txt is not blocking it. If so, it is probably caching or recrawl timing."
+      }
+    }
+  ]
+}
+  </script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "MaxTools",
+      "item": "https://mtansari8765lab.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Favicon Sizes Explained: 16, 32, 180, 192 and 512",
+      "item": "https://mtansari8765lab.github.io/guides/favicon-sizes-explained/"
+    }
+  ]
+}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="../../" aria-label="MaxTools home">
+        <img class="brand-logo" src="../../assets/logo.svg" alt="MaxTools" width="160" height="40">
+        <span class="brand-tag">Free online tools that run in your browser.</span>
+      </a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Toggle navigation">☰</button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul>
+          <li><a href="../../tools/">Tools</a></li>
+          <li><a href="../../#browse-categories">Categories</a></li>
+          <li><a href="../../#guides">Guides</a></li>
+          <li><a href="../../about.html">About</a></li>
+          <li><a href="../../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="header-actions">
+        <form class="site-search" action="../../tools/" method="get" role="search" aria-label="Site search">
+          <label class="visually-hidden" for="site-search-input">Search tools</label>
+          <input type="search" id="site-search-input" name="q" placeholder="Search tools" autocomplete="off">
+          <button type="submit">Search</button>
+        </form>
+        <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to light theme"><span class="theme-toggle-icon" aria-hidden="true">☀</span><span class="theme-toggle-label">Light</span></button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" id="main-content" tabindex="-1">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <a href="../../">Home</a> › <span aria-current="page">Guides</span> › <span aria-current="page">Favicon Sizes Explained</span>
+    </nav>
+
+    <article class="prose">
+      <h1>Favicon Sizes Explained: 16, 32, 180, 192 and 512</h1>
+      <p><small>Published 21 December 2026 · Updated 21 December 2026</small></p>
+      <p>A favicon is not one file at one size. The tab icon, the iPhone home-screen icon and the installed-web-app icon come from different files. Five sizes cover almost everything, and you can generate them from one square image with the <a href="../../tools/favicon-generator/">MaxTools Favicon Generator</a>.</p>
+
+      <h2>The 30-second answer</h2>
+      <table>
+        <thead><tr><th>Size</th><th>File</th><th>Used for</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr><td>16×16, 32×32, 48×48</td><td>Inside <code>favicon.ico</code></td><td>Browser tabs, bookmarks</td><td>Common practice (below)</td></tr>
+          <tr><td>180×180</td><td><code>apple-touch-icon.png</code></td><td>iPhone/iPad home screen</td><td>Apple, MDN</td></tr>
+          <tr><td>192×192, 512×512</td><td>PNGs in the web app manifest</td><td>Android / installed web apps</td><td>Google (web.dev), MDN</td></tr>
+        </tbody>
+      </table>
+      <p>One honest caveat: <strong>16×16 and 32×32 are common practice, not a specification requirement.</strong> No primary document checked mandates them. The W3C manifest specification uses <code>sizes="16x16 32x32 48x48"</code> in its example markup, and MDN calls 48×48 typical for tabs and bookmarks — convention, not a rule. The sizes a platform owner actually states are 180 (Apple), 192 and 512 (Google/Chromium), plus Google Search's rule below.</p>
+
+      <h2>Browser tabs and Google Search</h2>
+      <p>Link the tab icon with <code>rel="icon"</code>. MDN notes you can link several icons and the browser picks the most appropriate using <code>rel</code> and <code>sizes</code> as hints; browsers also request <code>/favicon.ico</code> from the site root automatically, but explicit links protect against convention changes.</p>
+      <p>Google Search has its own rules for the icon beside your result (Google Search Central, checked 21 December 2026):</p>
+      <ul>
+        <li>Square (1:1), <strong>at least 8×8px</strong>, with <strong>larger than 48×48px recommended</strong>. This is not the old "multiple of 48px" rule in outdated checklists — the current page does not say that.</li>
+        <li>Supported formats: <strong>BMP, GIF, ICO, PNG, JPEG, PPM and TIFF</strong>. SVG is not on the list, so an SVG-only setup gives Google nothing usable in Search.</li>
+        <li>The <code>&lt;link&gt;</code> tag goes in your <strong>home page</strong> header; Googlebot and Googlebot-Image must be able to crawl the page and icon; the icon URL should be stable.</li>
+        <li>One favicon per hostname, and changes can take days to weeks to be recrawled.</li>
+      </ul>
+      <p>A linked 180×180 or 192×192 PNG already satisfies the "larger than 48×48" recommendation, so Search needs no separate file.</p>
+
+      <h2>Apple touch icon: 180×180</h2>
+      <p>iPhones and iPads do not use the regular favicon for home-screen shortcuts. Apple's Safari documentation describes a PNG named <code>apple-touch-icon.png</code> in the site root, or a <code>&lt;link rel="apple-touch-icon"&gt;</code>, with <code>sizes</code> for different devices; its examples list 152×152, 167×167 and <strong>180×180</strong> (high-resolution iPhone). MDN likewise labels 180×180 as the 3× iPhone size. Apple's fallback rule — if no icon matches, the smallest larger one is used — means one 180×180 file is scaled down for devices wanting less.</p>
+      <p>Sourcing note: Apple's page sits in its documentation archive, so the mechanism is Apple-documented and the 180 size is corroborated by MDN, rather than being a current Apple design guideline.</p>
+
+      <h2>Android and installed web apps: 192×192 and 512×512</h2>
+      <p>Installable sites declare icons in the web app manifest's <code>icons</code> array. Google's web.dev guidance is explicit: <strong>for Chromium you must provide at least a 192×192 and a 512×512 icon</strong>, and Chrome scales them if only those two exist. MDN's manifest example uses the same pair. These serve the home screen, app launcher, task switcher and splash screens.</p>
+      <p>A manifest matching MDN's <code>icons</code> specification (each object: <code>src</code>, <code>sizes</code>, <code>type</code>, optional <code>purpose</code>):</p>
+      <pre><code>{
+  &quot;name&quot;: &quot;Example Site&quot;,
+  &quot;short_name&quot;: &quot;Example&quot;,
+  &quot;start_url&quot;: &quot;/&quot;,
+  &quot;display&quot;: &quot;standalone&quot;,
+  &quot;icons&quot;: [
+    { &quot;src&quot;: &quot;/icon-192.png&quot;, &quot;sizes&quot;: &quot;192x192&quot;, &quot;type&quot;: &quot;image/png&quot;, &quot;purpose&quot;: &quot;any&quot; },
+    { &quot;src&quot;: &quot;/icon-512.png&quot;, &quot;sizes&quot;: &quot;512x512&quot;, &quot;type&quot;: &quot;image/png&quot;, &quot;purpose&quot;: &quot;any&quot; },
+    { &quot;src&quot;: &quot;/icon-maskable-512.png&quot;, &quot;sizes&quot;: &quot;512x512&quot;, &quot;type&quot;: &quot;image/png&quot;, &quot;purpose&quot;: &quot;maskable&quot; }
+  ]
+}</code></pre>
+      <p>Per MDN: state exact sizes for raster formats like PNG, use <code>"sizes": "any"</code> for SVG, and remember a relative <code>src</code> resolves against the manifest URL, not the page. Link it with <code>&lt;link rel=&quot;manifest&quot; href=&quot;/site.webmanifest&quot;&gt;</code>.</p>
+      <p>The optional <code>maskable</code> entry is designed to be cropped into platform shapes (circle, rounded square). The W3C specification defines its safe zone as a centred circle with radius 40% of the icon size — on 512×512, a circle 409.6px across. Keep the logo inside it, extend the background to the edges, and ship it as a separate file rather than relabelling your normal icon.</p>
+
+      <h2>ICO vs PNG vs SVG</h2>
+      <p><strong>ICO</strong> can store several sizes in one file — MDN notes most formats hold one size, ICO holds multiple — which is why one <code>favicon.ico</code> carries 16, 32 and 48px. It is on Google Search's supported list.</p>
+      <p><strong>PNG</strong> is what Apple specifies for the touch icon and the usual manifest format. One size per file, accepted everywhere in this guide.</p>
+      <p><strong>SVG</strong> scales from one small file, declared with <code>sizes="any"</code> and <code>type="image/svg+xml"</code>. A good extra for browsers that support SVG favicons, but pair it with ICO/PNG: Google Search does not list SVG, and Apple asks for PNG.</p>
+      <pre><code>&lt;link rel=&quot;icon&quot; href=&quot;/favicon.ico&quot; sizes=&quot;16x16 32x32 48x48&quot;&gt;
+&lt;link rel=&quot;icon&quot; href=&quot;/icon.svg&quot; type=&quot;image/svg+xml&quot; sizes=&quot;any&quot;&gt;
+&lt;link rel=&quot;apple-touch-icon&quot; href=&quot;/apple-touch-icon.png&quot; sizes=&quot;180x180&quot;&gt;
+&lt;link rel=&quot;manifest&quot; href=&quot;/site.webmanifest&quot;&gt;</code></pre>
+
+      <h2>Common mistakes</h2>
+      <ul>
+        <li><strong>Only a 16×16 icon.</strong> Below Google's recommended Search size and far too small for home screens. Start from a large square original (512×512+) and scale down.</li>
+        <li><strong>Designing only at large size.</strong> The W3C spec warns downscaling detail to 16×16 loses it. Check the icon at real tab size and simplify if it turns to mush.</li>
+        <li><strong>SVG only.</strong> Browsers may show it; Google Search cannot use it and Apple wants PNG.</li>
+        <li><strong>Wrong <code>sizes</code> values.</strong> MDN: each declared size must actually be contained in the resource.</li>
+        <li><strong>Non-square artwork.</strong> Google requires 1:1; every size here is square. Crop first.</li>
+        <li><strong>Blocking the icon in robots.txt or changing its URL often.</strong> Both work against Google showing it.</li>
+        <li><strong>Expecting instant updates.</strong> Browsers cache favicons and Google recrawls on its schedule — days to weeks.</li>
+      </ul>
+      <p>Starting from a phone photo? Convert an iPhone HEIC copy first (<a href="../heic-vs-jpg/">HEIC vs JPG</a>), and shrink an oversized source with the <a href="../../tools/image-compressor/">Image Compressor</a> if needed.</p>
+
+      <h2>Frequently asked questions</h2>
+      <details>
+        <summary>What is the most important favicon size?</summary>
+        <p>No single size covers everything. A multi-size <code>favicon.ico</code> (16/32/48) plus 180×180 covers tabs, Search and iPhone home screens; add 192/512 if the site is installable.</p>
+      </details>
+      <details>
+        <summary>Must a favicon be a multiple of 48×48 for Google?</summary>
+        <p>No. Current guidance: square, at least 8×8px, larger than 48×48px recommended.</p>
+      </details>
+      <details>
+        <summary>Can one 512×512 PNG do everything?</summary>
+        <p>Platforms will scale it, and MDN notes one large image is usually sufficient. Trade-offs: detail loss at 16×16 and extra download weight.</p>
+      </details>
+      <details>
+        <summary>Where do the files go?</summary>
+        <p>Site root is the safe default — browsers request /<code>favicon.ico</code> there and Apple searches the root for <code>apple-touch-icon.png</code>. Explicit links allow hosting elsewhere.</p>
+      </details>
+      <details>
+        <summary>Why isn&#x27;t my new favicon showing?</summary>
+        <p>Verify the file loads, tags are in the <code>&lt;head&gt;</code> (home page for Google), and <code>robots.txt</code> is not blocking it. If so, it is probably caching or recrawl timing.</p>
+      </details>
+
+      <h2>Sources</h2>
+      <p>Checked 21 December 2026.</p>
+      <ul>
+        <li>MDN, <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/link">"&lt;link&gt; element"</a> — <code>rel="icon"</code>, <code>sizes</code>/<code>any</code>, ICO multi-size, 180×180 for 3× iPhone, automatic <code>/favicon.ico</code>.</li>
+        <li>MDN, <a href="https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps/Manifest/Reference/icons">"icons — Web app manifest"</a> — <code>src</code>/<code>sizes</code>/<code>type</code>/<code>purpose</code>, exact raster sizes, <code>any</code> for SVG, relative <code>src</code>, 48×48 typical for tabs/bookmarks.</li>
+        <li>MDN, <a href="https://developer.mozilla.org/docs/Web/Manifest">"Web application manifest"</a> — manifest overview and 192/512 example.</li>
+        <li>Google Search Central, <a href="https://developers.google.com/search/docs/appearance/favicon-in-search">"Define a favicon to show in search results"</a> — square ≥8×8px, &gt;48×48px recommended, formats, home-page tag, crawlability, stable URL, recrawl timing.</li>
+        <li>Google web.dev, <a href="https://web.dev/articles/add-manifest#icons">"Add a web app manifest"</a> — Chromium requires ≥192×192 and 512×512 manifest icons.</li>
+        <li>Apple (documentation archive), <a href="https://developer.apple.com/library/archive/documentation/AppleApplications/Reference/SafariWebContent/ConfiguringWebApplications/ConfiguringWebApplications.html">"Configuring Web Applications"</a> — root <code>apple-touch-icon.png</code>, <code>sizes</code> examples incl. 180×180, smallest-larger fallback.</li>
+        <li>W3C, <a href="https://www.w3.org/TR/appmanifest/">"Web Application Manifest"</a> (Working Draft) — <code>16x16 32x32 48x48</code> example, 16×16 detail loss, maskable safe zone (40% radius).</li>
+        <li>16×16/32×32 are labelled common practice: no primary source checked mandates them.</li>
+      </ul>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <nav aria-label="Footer navigation">
+        <ul>
+          <li><a href="../../">Home</a></li>
+          <li><a href="../../tools/">All Tools</a></li>
+          <li><a href="../../#browse-categories">Categories</a></li>
+          <li><a href="../../#guides">Guides</a></li>
+          <li><a href="../../about.html">About</a></li>
+          <li><a href="../../contact.html">Contact</a></li>
+          <li><a href="../../privacy.html">Privacy</a></li>
+          <li><a href="../../terms.html">Terms</a></li>
+        </ul>
+      </nav>
+      <div class="footer-links">
+        <h2>Other Useful Links</h2>
+        <ul>
+          <li><a href="https://mtansari8765lab.github.io/trade-calc/">Dr.Building &mdash; free home-building and DIY calculators</a></li>
+          <li><a href="https://mtansari8765lab.github.io/steadycents/">Dr.Budget &mdash; free budgeting calculators and money guides</a></li>
+          <li><a href="https://mtansari8765lab.github.io/findaro/">Dr.Find &mdash; free search and everyday tools</a></li>
+        </ul>
+      </div>
+      <p class="footer-note"><img class="footer-logo" src="../../assets/logo.svg" alt="MaxTools" width="200" height="50">© <span id="year">2026</span> MaxTools. Free online tools that run in your browser.</p>
+    </div>
+  </footer>
+  <script src="../../assets/main.js"></script>
+
+<div id="qt-consent" hidden style="position:fixed;left:0;right:0;bottom:0;z-index:9999;background:#1f2937;color:#f9fafb;padding:14px 18px;font-size:14px;line-height:1.5;box-shadow:0 -2px 12px rgba(0,0,0,.25);font-family:system-ui,-apple-system,sans-serif;">
+  <span>We use cookies for anonymous analytics (Google Analytics) to see which pages are popular. No personal data is collected. <a href="https://mtansari8765lab.github.io/privacy.html" style="color:#93c5fd;text-decoration:underline;">Privacy policy</a></span>
+  <span style="display:inline-block;margin-left:12px;white-space:nowrap;margin-top:8px;">
+    <button id="qt-consent-accept" style="background:#2563eb;color:#fff;border:0;border-radius:6px;padding:8px 16px;margin-right:8px;cursor:pointer;font-size:14px;">Accept</button>
+    <button id="qt-consent-decline" style="background:transparent;color:#e5e7eb;border:1px solid #6b7280;border-radius:6px;padding:8px 16px;cursor:pointer;font-size:14px;">Decline</button>
+  </span>
+</div>
+<script>
+(function(){
+  var KEY='qt-consent-choice', banner=document.getElementById('qt-consent');
+  function apply(choice){
+    if(window.gtag){try{gtag('consent','update',{'analytics_storage':choice});}catch(e){}}
+    try{localStorage.setItem(KEY,choice);}catch(e){}
+    banner.hidden=true;
+  }
+  var saved=null;
+  try{saved=localStorage.getItem(KEY);}catch(e){}
+  if(saved==='granted'||saved==='denied'){ if(window.gtag){try{gtag('consent','update',{'analytics_storage':saved});}catch(e){}} }
+  else { banner.hidden=false; }
+  document.getElementById('qt-consent-accept').addEventListener('click',function(){apply('granted');});
+  document.getElementById('qt-consent-decline').addEventListener('click',function(){apply('denied');});
+})();
+</script>
+
+</body>
+</html>
