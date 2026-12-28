@@ -46,7 +46,7 @@
   </url>
   <url>
     <loc>https://mtansari8765lab.github.io/tools/pdf-merger/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mtansari8765lab.github.io/tools/qr-code-generator/</loc>
@@ -54,7 +54,7 @@
   </url>
   <url>
     <loc>https://mtansari8765lab.github.io/tools/pdf-splitter/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mtansari8765lab.github.io/tools/favicon-generator/</loc>
@@ -226,7 +226,7 @@
   </url>
   <url>
     <loc>https://mtansari8765lab.github.io/guides/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-28</lastmod>
   </url>
   <url>
     <loc>https://mtansari8765lab.github.io/guides/compress-image-to-100kb/</loc>
@@ -243,5 +243,9 @@
   <url>
     <loc>https://mtansari8765lab.github.io/guides/png-vs-jpg/</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://mtansari8765lab.github.io/guides/how-to-merge-pdf-files/</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>
